@@ -1,1 +1,1 @@
-This wiki is currently a work-in-progress
+This wiki is currently a work-in-progress and will be coming soon
