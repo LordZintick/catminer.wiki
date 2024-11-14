@@ -1,4 +1,4 @@
-# Diamonds
+# ![catminer2-diamond](https://github.com/user-attachments/assets/d2782db2-fcc1-4e1c-87d5-dc9031b5fcd0) Diamonds
 Diamonds are most special and rarest currency, requiring **6** rebirths and some crystals to unlock their chance upgrade
 > [!NOTE]
 > Diamonds can only be acquired and their chance is only applied when you get a crystal, so make sure your crystal chance is pretty high!
