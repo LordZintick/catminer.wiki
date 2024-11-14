@@ -5,3 +5,4 @@
 [Gems](https://github.com/LordZintick/catminer/wiki/Gems) <br>
 [Crystals](https://github.com/LordZintick/catminer/wiki/Crystals) <br>
 [Diamonds](https://github.com/LordZintick/catminer/wiki/Diamonds) <br>
+[Cat Treats](https://github.com/LordZintick/catminer/wiki/Cat-Treats)
