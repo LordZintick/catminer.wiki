@@ -2,10 +2,13 @@
 The main currency of the game, catcoins are easily aquired and used to buy a multitude of things, such as the gem chance upgrade and cps (catcoins per second) upgrades
   > [!NOTE]
   > Catcoins are not aquired by a chance, you get a certain amount of them per click/second
+
 ## Catcoin Upgrades
-Catcoins can be used to buy catcoin upgrades, which there are **six** of.
+Catcoins can be used to buy catcoin upgrades, which there are **6** of.
+
 ### ![catminer2-pickaxe](https://github.com/user-attachments/assets/eed48cda-c922-435b-9f95-99548f80de81) Pickaxe Upgrades
 Pickaxe upgrades increase the catcoin yield from the rock
+
 #### ![catminer2-pickaxe-upgrade](https://github.com/user-attachments/assets/437cc015-6ffc-4823-b9d6-2979538d4cc5) Basic Pickaxe Upgrade
 Upgrades the pickaxe using catcoins, increasing the catcoin yield from the rock by +1 catcoin.
 > [!TIP]
@@ -14,7 +17,8 @@ Upgrades the pickaxe using catcoins, increasing the catcoin yield from the rock 
 ### Workers
 Workers increase your catcoins per second (cps) by mining the rock for you.
 <br>
-There are currently **three** workers that you can buy
+There are currently **3** workers that you can buy
+
 #### ![catminer2-mini-cat-miner](https://github.com/user-attachments/assets/0acf8221-b8c0-4345-a9e8-6e216dc2954c) Cat Miner
 A simple cat miner will mine the rock for you and give you some catcoins.
 <br>
