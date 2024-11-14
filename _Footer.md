@@ -1,5 +1,5 @@
 ## Catminer 2 - New Adventures Wiki
-[Home](https://github.com/LordZintick/catminer/wiki)
+[Home](https://github.com/LordZintick/catminer/wiki) <br>
 [Rebirthing](https://github.com/LordZintick/catminer/Rebirthing)
 ### Currencies:
 [Catcoins](https://github.com/LordZintick/catminer/wiki/Catcoins) <br>
