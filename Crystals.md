@@ -1,4 +1,4 @@
-# Crystals
+# ![catminer2-crystal](https://github.com/user-attachments/assets/7e6a0460-d5f1-4ae0-9010-1d2c97e74260) Crystals
 Crystals are the next rarest currency, and their chance upgrade is unlocked at **4** rebirths
 
 ## Crystal Upgrades
