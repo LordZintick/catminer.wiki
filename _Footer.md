@@ -1,6 +1,7 @@
 ## Catminer 2 - New Adventures Wiki
 [Home](https://github.com/LordZintick/catminer/wiki) <br>
-[Rebirthing](https://github.com/LordZintick/catminer/Rebirthing)
+[Rebirthing](https://github.com/LordZintick/catminer/Rebirthing) <br>
+[The Laboratory](https://github.com/LordZintick/catminer/The-Laboratory)
 ### Currencies:
 [Catcoins](https://github.com/LordZintick/catminer/wiki/Catcoins) <br>
 [Gems](https://github.com/LordZintick/catminer/wiki/Gems) <br>
