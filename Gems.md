@@ -7,7 +7,7 @@ Pickaxe upgrades increase the catcoin yield from the rock
 #### ![catminer2-gem-pickaxe-upgrade](https://github.com/user-attachments/assets/6ba1310d-6d8b-4891-a357-bedaff64af07) Gem-Reinforced Pickaxe
 Starting at a price of 5 gems, this increases the catcoin yield of the rock by +10 catcoins
 ### ![catminer2-mini-gem-driller](https://github.com/user-attachments/assets/7f83efb3-ff5d-4aa2-9685-b8355868dac0) Deep Drilling
-Deep drilling is the main source of rare resources including gems
+Deep drilling is the main source of rare resources including gems and crystals
 #### ![catminer2-gem-driller](https://github.com/user-attachments/assets/fb922e76-162b-46a2-b176-c0e824f9062c) Gem Driller
 A gem driller can be bought for a price starting at 500 catcoins, and increases gem chance by +1%
 > [!NOTE]
