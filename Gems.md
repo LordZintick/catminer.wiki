@@ -1,5 +1,5 @@
 # ![catminer2-gem](https://github.com/user-attachments/assets/76df2492-3f16-4a05-8da5-d130e27ce32c) Gems
-Gems are the most common of the rarer resources, only requiring **2** rebirths to unlock their +1% chance upgrade
+Gems are the second most common, only requiring 2 rebirths to unlock their chance upgrade.
 ## Gem Upgrades
 Gems can be spent on **3** upgrades currently
 ### ![catminer2-pickaxe](https://github.com/user-attachments/assets/eed48cda-c922-435b-9f95-99548f80de81) Pickaxe Upgrades
