@@ -1,5 +1,5 @@
 # ![catminer2-rebirth](https://github.com/user-attachments/assets/39986d36-0a7c-4a37-a05e-fecc68de46ac) Rebirthing
-Rebirthing resets most of your progress \([specifications]()\) in return for some cat treats and new unlocks (at certain increments)
+Rebirthing resets most of your progress \([specifications](https://github.com/LordZintick/catminer/wiki/Rebirthing#reset-specifications)\) in return for some cat treats and new unlocks (at certain increments)
 <br>
 Rebirthing costs a certain amount of catcoins, gems, crystal, and diamonds depending on how many rebirths you have done
 > [!TIP]
