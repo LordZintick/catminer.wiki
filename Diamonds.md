@@ -3,11 +3,6 @@ Diamonds are most special and rarest currency, requiring **6** rebirths and some
 > [!NOTE]
 > Diamonds can only be acquired and their chance is only applied when you get a crystal, so make sure your crystal chance is pretty high!
 
-> [!IMPORTANT]
-> Addressed by [this issue](https://github.com/LordZintick/catminer/issues/3), diamonds are not currently obtainable!
-> <br>
-> This is extremely high priority, though, and will be fixed as soon as possible in the next update
-
 ## Diamond Upgrades
 Diamonds can be spent on diamond upgrades, which there are **3** of
 
